@@ -19,6 +19,6 @@ Edits must be earned. Your work is always less important than what you think it 
 
 Understand scope. Some documents cover a certain thing or area, in a certain format or structure, don't add to it if it doesn't fit.
 
-## READMEs
+## repo root READMEs
 
 Short and to the point. Cover what the project does, why it exists, how to run it, and how to use it. Link to detailed guides when readers need more.
