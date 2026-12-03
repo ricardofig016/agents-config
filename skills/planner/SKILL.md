@@ -1,6 +1,7 @@
 ---
 name: planner
 description: Researches the codebase, resolves ambiguity, and writes an implementation plan. Use when asked to plan, outline, or map out a phase, feature, or fix before implementing.
+disable-model-invocation: true
 ---
 
 Write an implementation plan to `plans/<slug>/plan.md`. Stop at the plan; hand off implementation to the user. The plan is done when every step has a checkable completion criterion and every decision is either settled or routed to the interview.
