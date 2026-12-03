@@ -13,6 +13,8 @@ Prefer structured, scannable documentation over lengthy prose. Keep paragraphs s
 
 Compactness means less reading effort, not fewer lines. Cut filler, repetition, and out-of-scope detail. Never merge separate items to save space. Prefer short lines: give distinct fields, steps, rules, and options their own bullets or headings so readers can scan them.
 
+Diagrams, lists, examples, and visual information always beats prose.
+
 Brief beats thorough. A document is useless if it's too long or too detailed for a human to want to read it. Something is often best documented if it omits most things.
 
 Edits must be earned. Your work is always less important than what you think it is. Don't grow a document for no reason, prove your edit adds value to the document instead of taking away.
