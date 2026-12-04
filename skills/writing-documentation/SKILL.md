@@ -5,7 +5,9 @@ description: Write or edit human-facing documentation and READMEs.
 
 If you're writing in markdown, invoke the `writing-markdown` skill.
 
-## Documents
+Leave human-facing docs unchanged during implementation unless the user requests a docs change or the change makes an existing instruction materially wrong. In the second case, make the smallest correction that restores truth.
+
+If you think new documentation is needed, ask the user directly for approaval.
 
 Describe how things work today. Use familiar headings and put information where readers expect to find it. Use steps for procedures and bullets for facts readers need to scan.
 
@@ -21,6 +23,8 @@ Edits must be earned. Your work is always less important than what you think it 
 
 Understand scope. Some documents cover a certain thing or area, in a certain format or structure, don't add to it if it doesn't fit.
 
-## repo root READMEs
+## READMEs at repo root
 
-Short and to the point. Cover what the project does, why it exists, how to run it, and how to use it. Link to detailed guides when readers need more.
+Keep the README focused on the project's purpose and the steps readers need to get started. Link to existing detailed guides when readers need more.
+
+Before editing a README, identify the requested change it satisfies or the existing instruction it repairs. If it doesn't fit in the README, don't write it.

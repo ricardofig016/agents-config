@@ -41,7 +41,7 @@ The requirements can be wrong about the existing code, since they were settled i
 
 Never assume or guess anything, ask the user. A decision that belongs to the user goes through the `interview` skill, including a question that appears mid-implementation. A blocker gets raised before it gets worked around.
 
-The work writes more than the request names. Load the matching skill before the first write of each kind:
+Before writing an in-scope artifact, load the matching skill.
 
 - code comments: `code-commenting`
 - any markdown file: `writing-markdown`
