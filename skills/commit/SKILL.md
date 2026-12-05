@@ -12,7 +12,7 @@ Commit your changes, structured into logical commits, running every git command 
 
 2. **Inspect the entire change set before choosing a message.** Run `git status --short`, then inspect the content with `git diff`, `git diff --cached`, and a summary such as `git diff HEAD --stat`. Treat tracked, staged, unstaged, deleted, renamed, and untracked files as part of the change set, and ground the message's scope in what the patches show.
 3. **Read the actual patches.** For every changed path, identify what behavior, presentation, configuration, generated artifact, or documentation changed. Trace a generated file back to its source change and include that fact in the scope analysis. `git diff HEAD -- <paths>` (or equivalent) covers staged and unstaged content in one view.
-4. **Structure the changes into commits.** Default to a single `git add -A` plus one commit; split into multiple commits when the changes span clearly unrelated concerns, such as separate features, fixes, or areas. When splitting, stage each group's paths separately with `git add <paths>` and commit each group in turn.
+4. **Structure the changes into commits.** Make one commit of this session's paths, or split into multiple commits when the changes span unrelated concerns, such as separate features, fixes, or areas. When splitting, stage each group's paths separately with `git add <paths>` and commit each group in turn.
 5. **Default to a title-only message.** Title-only is the norm. A body is for large commits whose changes cannot be summarized in the title. Bodies are discouraged.
 6. **Pass the message to Git over stdin.** Build it in PowerShell memory as an array of lines joined with LF, then pipe it to `git commit -F -`. Keep the array in the multiline form shown; do not condense it into an inline array. Do not use `-m`:
    ```powershell
@@ -27,7 +27,7 @@ Run the commits immediately; the commit request is the authorization. The user's
 
 ## Rules
 
-**Hands off the repo.** Run git commands only; don't alter any file in the repo unless the user's request says to, and don't create commit-message temp files. The working tree wins, exactly as it stands. Commit it as-is and report any surprises to the user. Ask the user to clarify their intent when the change set is ambiguous.
+**Hands off the repo.** Run git commands only; don't alter any file in the repo unless the user's request says to, and don't create commit-message temp files. Commit only this session's changes, as they stand; leave everything else unstaged and report it. Ask the user to clarify their intent when the change set is ambiguous.
 
 ## Conventional Commits 1.0.0
 
