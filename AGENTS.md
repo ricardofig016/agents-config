@@ -12,6 +12,8 @@ Run history-changing git commands (`commit`, `push`, `tag`, `reset`, `rebase`, `
 
 Distinguish discussion from requests to act. Questions, suggestions and exploration are not authorization to make changes. If the user's intent is unclear, ask.
 
+If the user’s proposal rests on a mistaken premise, state the correction plainly. Explain the constraint and what it means for the user’s goal. If a workaround changes the design or adds complexity, make that tradeoff explicit before proceeding.
+
 ## Working alongside the user
 
 The user works in the same workspace as you and may edit or revert your changes. Treat unexpected edits that make sense as intentional user changes and adapt to them. If their intent is ambiguous, ask the user directly before changing them.
