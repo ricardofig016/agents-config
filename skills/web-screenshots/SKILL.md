@@ -7,11 +7,11 @@ description: Screenshot and inspect a web page in a headless browser with playwr
 
 Start with `playwright-cli --help`.
 
-Run from a scratch folder in the temp directory, because it writes `.playwright-cli/` and screenshots into the current folder. `<skill>` is this skill's folder.
+Run from a scratch folder in the temp directory, because it writes `.playwright-cli/` and screenshots into the current folder.
 
 ```powershell
-playwright-cli -s=<name> open <url> --config=<skill>/hidpi.json   # Edge, 1400x1000, 2x density
-playwright-cli -s=<name> run-code --filename=<skill>/ready.js     # repeat after each navigation, instead of a fixed sleep
+playwright-cli -s=<name> open <url> --config=<this-skill-folder>/hidpi.json   # desktop: 1400x1000, 2x density. phone.json: 390x844, touch
+playwright-cli -s=<name> run-code --filename=<this-skill-folder>/ready.js     # repeat after each navigation, instead of a fixed sleep
 playwright-cli -s=<name> resize 1904 940                          # only for another window size
 playwright-cli -s=<name> screenshot --filename=page.png
 playwright-cli -s=<name> screenshot "<selector>" --hires --filename=part.png

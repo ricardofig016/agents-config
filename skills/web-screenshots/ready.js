@@ -1,4 +1,4 @@
-async (page) => {
+async function ready(page) {
   await page.waitForLoadState("networkidle");
   await page.evaluate(async () => {
     await document.fonts.ready;
@@ -6,4 +6,4 @@ async (page) => {
       [...document.images].map((image) => image.decode().catch(() => {})),
     );
   });
-};
+}
