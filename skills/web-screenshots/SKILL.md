@@ -1,0 +1,25 @@
+---
+name: web-screenshots
+description: Screenshot and inspect a web page in a headless browser with playwright-cli. Use to check UI changes visually.
+---
+
+# Web screenshots
+
+Start with `playwright-cli --help`.
+
+Run from a scratch folder in the temp directory, because it writes `.playwright-cli/` and screenshots into the current folder. `<skill>` is this skill's folder.
+
+```powershell
+playwright-cli -s=<name> open <url> --config=<skill>/hidpi.json   # Edge, 1400x1000, 2x density
+playwright-cli -s=<name> run-code --filename=<skill>/ready.js     # repeat after each navigation, instead of a fixed sleep
+playwright-cli -s=<name> resize 1904 940                          # only for another window size
+playwright-cli -s=<name> screenshot --filename=page.png
+playwright-cli -s=<name> screenshot "<selector>" --hires --filename=part.png
+playwright-cli -s=<name> console error
+playwright-cli -s=<name> close
+```
+
+- Pick your own session `<name>`: other agents share the machine.
+- Screenshots are 1x unless you pass `--hires`.
+- `ready.js` waits for network, fonts and images, not for animations. Wait on the element or state you expect.
+- Close the session and delete the scratch folder when done.
